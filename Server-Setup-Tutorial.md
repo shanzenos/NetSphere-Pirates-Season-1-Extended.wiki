@@ -2,8 +2,10 @@ Here is a basic tutorial on Server Setup:
 ## Part 1: DATABASE TUTORIAL
 
 ### 1. Pre-Req files
-Make sure to have installed the pre-requisite files FIRST before starting this step.
-They are packaged with each server emulator (mysql install & redist installers)
+Make sure to setup the pre-requisites:
+[MySQL](https://www.mysql.com/) or SQLlite
+[C++ 2015 Redist](https://www.microsoft.com/en-us/download/details.aspx?id=48145) for the game client
+[.NET Framework 4.6](https://www.microsoft.com/en-us/download/details.aspx?id=48130) for the server
 
 ### 2. Locating your MySQL install & Config
 First, navigate to where you installed MySQL, then to the folder inside that MySQL then the folder "bin". If un-changed, the normal path is: "C:\Program Files (x86)\MySQL\MySQL Server 5.5\bin" it is in here you will find the only program with an icon (MySQLInstanceConfig). Begin by running this program.
