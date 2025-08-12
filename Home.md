@@ -5,11 +5,11 @@ This Wiki will compile documentation regarding the server, game client, general 
 # Index
 
 ## Tutorials
-[Server Setup](https://github.com/shanzenos/NetSphere-Pirates-Season-1-Extended/wiki/Server-Setup-Tutorial)
-Game Client Setup
+* [Server Setup](https://github.com/shanzenos/NetSphere-Pirates-Season-1-Extended/wiki/Server-Setup-Tutorial)
+* Game Client Setup
 
 ## Misc Links
-[Client Archives](https://archive.org/details/s4lgameclientarchives)
-[Other Server Source Code Archives](https://archive.org/details/s4lserver-emuarchive)
-[Mod Archives](https://archive.org/details/S4L-Mod-Archive)
-[Mods](https://gamebanana.com/games/6607)
+* [Client Archives](https://archive.org/details/s4lgameclientarchives)
+* [Other Server Source Code Archives](https://archive.org/details/s4lserver-emuarchive)
+* [Mod Archives](https://archive.org/details/S4L-Mod-Archive)
+* [Mods](https://gamebanana.com/games/6607)
