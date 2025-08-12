@@ -63,12 +63,12 @@ there is also a such thing as UDP sockets in the setup, in short this will allow
 
 You may also bypass the need for sockets with a tunneling program like hamachi or zerotier. The method for setting that up is largely the same as normal setup, just with the IP of those programs as the server IP's.
 
-### 4. Playing online or via LAN
+### 2. Playing online or via LAN
 -LAN: If you are playing via LAN or Tunneling you need not worry about external IP's and if on LAN you can simply leave everything on your internal IP.
 
 -Online: If you are planning to play over the internet you must use an external IP to host the server. This can be gotten online most easily. If you are hosting the server from your own machine you may need to use DMZ to make use of your external IP. Be advised that unlike port forwarding DMZ can be quite a risk as it opens every port on your router's firewall. It's not recommended for public servers, but may be fine in private. Be advised IP's like "16.0.0.8" are not likely to be external IP's, they are likely internal (on your home network).
 
-### 5. Setting Up Config
+### 3. Setting Up Config
 Here we'll get into configuring the server's HJSON files, which are it's config. 
 
 ### Auth config:
@@ -235,5 +235,5 @@ This is the suggested configuration for Game. Depending on how you setup your da
 
 -The rest of the options should be fairly self explainatory.
 
-### 6. Firewall Exception
+### 4. Firewall Exception
 This one is fairly simple, make sure that you set Auth.exe and Game.exe inside the server folder to run as admin in properties (right click), compatibility. Second and more importantly, make sure to open your OS' (guide will assume windows) firewall and add Auth.exe and Game.exe to your firewall exceptions with PUBLIC AND PRIVATE boxes both ticked before accepting.
