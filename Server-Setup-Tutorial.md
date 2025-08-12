@@ -7,10 +7,7 @@ Make sure to setup the pre-requisites:
 [C++ 2015 Redist](https://www.microsoft.com/en-us/download/details.aspx?id=48145) for the game client
 [.NET Framework 4.6](https://www.microsoft.com/en-us/download/details.aspx?id=48130) for the server
 
-### 2. Locating your MySQL install & Config
-First, navigate to where you installed MySQL, then to the folder inside that MySQL then the folder "bin". If un-changed, the normal path is: "C:\Program Files (x86)\MySQL\MySQL Server 5.5\bin" it is in here you will find the only program with an icon (MySQLInstanceConfig). Begin by running this program.
-
-### 3. Configuring your MySQL database
+### 2. Configuring your MySQL database
 Now you'll begin configuring an instance of MySQL, your database's engine which powers it. If you know what you are doing, you're fine, if not follow the steps below:
 -1. Choose detailed configuration.
 
@@ -32,7 +29,7 @@ Now you'll begin configuring an instance of MySQL, your database's engine which 
 
 -10. Hit execute and your MySQL service + config should be completed.
 
-### 4. Accessing your MySQL instance and creating your database
+### 3. Accessing your MySQL instance and creating your database
 Here we will enter MySQL via a GUI, and create your database. For this step install the MySQL workbench tool included. Load up your database tool (workbench) and create a new connection/choose connect to...
 
 -It should be "standard  TCP/IP"
@@ -66,12 +63,12 @@ there is also a such thing as UDP sockets in the setup, in short this will allow
 
 You may also bypass the need for sockets with a tunneling program like hamachi or zerotier. The method for setting that up is largely the same as normal setup, just with the IP of those programs as the server IP's.
 
-### 3. Playing online or via LAN
+### 4. Playing online or via LAN
 -LAN: If you are playing via LAN or Tunneling you need not worry about external IP's and if on LAN you can simply leave everything on your internal IP.
 
 -Online: If you are planning to play over the internet you must use an external IP to host the server. This can be gotten online most easily. If you are hosting the server from your own machine you may need to use DMZ to make use of your external IP. Be advised that unlike port forwarding DMZ can be quite a risk as it opens every port on your router's firewall. It's not recommended for public servers, but may be fine in private. Be advised IP's like "16.0.0.8" are not likely to be external IP's, they are likely internal (on your home network).
 
-### 4. Setting Up Config
+### 5. Setting Up Config
 Here we'll get into configuring the server's HJSON files, which are it's config. 
 
 ### Auth config:
@@ -238,5 +235,5 @@ This is the suggested configuration for Game. Depending on how you setup your da
 
 -The rest of the options should be fairly self explainatory.
 
-### 5. Firewall Exception
+### 6. Firewall Exception
 This one is fairly simple, make sure that you set Auth.exe and Game.exe inside the server folder to run as admin in properties (right click), compatibility. Second and more importantly, make sure to open your OS' (guide will assume windows) firewall and add Auth.exe and Game.exe to your firewall exceptions with PUBLIC AND PRIVATE boxes both ticked before accepting.
