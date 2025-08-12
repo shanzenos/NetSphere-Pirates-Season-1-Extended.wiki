@@ -1,4 +1,4 @@
-# Here is a basic tutorial on Server Setup:
+Here is a basic tutorial on Server Setup:
 ## Part 1: DATABASE TUTORIAL
 
 ### 1. Pre-Req files
