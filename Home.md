@@ -13,6 +13,7 @@ This Wiki will compile documentation regarding the server, game client, general 
 * [Client Resource Tools](https://archive.org/download/S4L-Mod-Archive/S4%20League%20Mod%20Archive/TOOLS/All%20Resource%20Tools.rar)
 * [Data Extractor Tool](https://archive.org/download/S4L-Mod-Archive/S4%20League%20Mod%20Archive/TOOLS/S4%20Client%20Data%20Extractor.7z)
 * [Lua Decompiler Tool](https://archive.org/download/S4L-Mod-Archive/S4%20League%20Mod%20Archive/TOOLS/S4%20Lua%20Decompiler.7z)
+* [XML to Database Tool](https://github.com/oscarsantanaarias/s4league_xml_extractor_s1/tree/main)
 
 ## Misc Links
 * [Client Archives](https://archive.org/details/s4lgameclientarchives)
