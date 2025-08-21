@@ -44,9 +44,9 @@ Here we will enter MySQL via a GUI, and create your database. For this step inst
 
 Onto the creation of the database, once you are connected.
 
--Create a database, create 2, one named "auth" and one named "game"
+-Create two databases, one named "auth" and one named "game"
 
--Click on each twice to open them both
+-Click on each twice to open them both, open the "sql" folder in the source or github project [here](https://github.com/shanzenos/NetSphere-Pirates-Season-1-Extended/tree/main/sql)
 
 -On auth, right click and choose to load dump (or import), a file path box will pop up, navigate to your S4 Server's DATABASE folder (Or the SQL folder in the source code of any of the other emulators). Inside, select "auth_default.sql" and hit next. The dump will load it's self and auto-create your database.
 
