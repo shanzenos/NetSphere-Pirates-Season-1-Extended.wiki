@@ -9,6 +9,7 @@ Make sure to setup the pre-requisites:
 
 ### 2. Configuring your MySQL database
 Now you'll begin configuring an instance of MySQL, your database's engine which powers it. If you know what you are doing, you're fine, if not follow the steps below:
+
 -1. Choose detailed configuration.
 
 -2. If you are running the server off a computer, choose developer machine. If you are running the server on a real server, choose server machine.
