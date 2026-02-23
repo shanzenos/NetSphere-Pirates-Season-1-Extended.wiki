@@ -7,7 +7,7 @@ This Wiki will compile documentation regarding the server, game client, general 
 ## Tutorials
 * [Server Setup](https://github.com/shanzenos/NetSphere-Pirates-Season-1-Extended/wiki/Server-Setup-Tutorial)
 * [Game Client Setup](https://github.com/shanzenos/NetSphere-Pirates-Season-1-Extended/wiki/Game-Client-Setup-Tutorial)
-* [Additional Tutorials & Documentation](https://gamebanana.com/tuts/19514)
+* [Additional Tutorials & Documentation](https://gamebanana.com/tuts/games/6607)
 
 ## S4 Dev Tools
 * [SCN Tool by Aeven](https://github.com/Aeven-Dev/UnityScnTool)
