@@ -60,14 +60,14 @@ You must forward the following ports on whatever IP you will be hosting the serv
 TCP: 28002, 28003, 28004, 28005
 UDP: 22000
 
-there is also a such thing as UDP sockets in the setup, in short this will allow better networking the more you open up. The sockets can be assigned whatever port you want, but it is suggested you go from port 28006 onward. Up to 10-15 sockets is recommended as the minimum. THE SOCKETS MUST BE FORWARDED TOO!!!
+You will also want to setup the UDP listener sockets. They can be assigned whatever port you want, but it is suggested you go from port 28006 onward for consistency. Anywhere from 5-10 UDP listener ports recommended.
 
-You may also bypass the need for sockets with a tunneling program like hamachi or zerotier. The method for setting that up is largely the same as normal setup, just with the IP of those programs as the server IP's.
+You may also setup with a tunneling program like hamachi, radminVPN or zerotier. The method for setting that up is largely the same as normal setup, just with the IP of those programs as the server IP's.
 
 ### 2. Playing online or via LAN
 -LAN: If you are playing via LAN or Tunneling you need not worry about external IP's and if on LAN you can simply leave everything on your internal IP.
 
--Online: If you are planning to play over the internet you must use an external IP to host the server. This can be gotten online most easily. If you are hosting the server from your own machine you may need to use DMZ to make use of your external IP. Be advised that unlike port forwarding DMZ can be quite a risk as it opens every port on your router's firewall. It's not recommended for public servers, but may be fine in private. Be advised IP's like "16.0.0.8" are not likely to be external IP's, they are likely internal (on your home network).
+-Online: If you are planning to play over the internet you must use an external IP to host the server.
 
 ### 3. Setting Up Config
 Here we'll get into configuring the server's HJSON files, which are it's config. 
@@ -226,15 +226,13 @@ This is the suggested configuration for auth. Depending on how you setup your da
 
 This is the suggested configuration for Game. Depending on how you setup your database depends on the information written at the mid-section (i.e. password, username). 1 listener thread is just the minimum, you can feel free to use more provided your system can use more than a single core, which most can.
 
--The UDP sockets as stated before help improve networking. Feel free to set as many as you want. 25 is a very reliable amount. But a minimum of 10-15 should be enough. Increase as needed.
+-The UDP listener ports can be increased as needed. Recommended setting up at least 5-10 of them. 
 
 -The listener threads can be increased at will depending on how many cores your system has, and how strong it's CPU is.
 
--Similar to the UDP sockets and listener threads the Worker threads will improve networking and ingame preformance. 8 is reccomended.
+-Additional worker threads will improve server performance if your hardware allows.
 
 -If you disabled noob mode (you should) in auth's config, you must do it here too.
-
--The rest of the options should be fairly self explainatory.
 
 ### 4. Firewall Exception
 This one is fairly simple, make sure that you set Auth.exe and Game.exe inside the server folder to run as admin in properties (right click), compatibility. Second and more importantly, make sure to open your OS' (guide will assume windows) firewall and add Auth.exe and Game.exe to your firewall exceptions with PUBLIC AND PRIVATE boxes both ticked before accepting.
